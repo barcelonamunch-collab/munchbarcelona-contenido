@@ -168,7 +168,16 @@
         "ca": "Entusiasta de la tecnologia, la IA i les practiques BDSM. \nPer això m'encarrego de la part tecnològica del Munch.\nContinuo aprenent en aquest món com Dom i simplement intento conèixer persones amb qui compartir interessos."
       },
       "foto": "imagenes/pigdom-1796326137838.jpg",
-      "enlaces": [],
+      "enlaces": [
+        {
+          "tipo": "instagram",
+          "url": "https://www.instagram.com/pig.dom835?cnvx=cmRvamx2anU3NHdx"
+        },
+        {
+          "tipo": "fetlife",
+          "url": "https://fetlife.com/PigDom"
+        }
+      ],
       "roles": [
         "it"
       ],
