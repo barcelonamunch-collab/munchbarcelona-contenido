@@ -176,6 +176,10 @@
         {
           "tipo": "fetlife",
           "url": "https://fetlife.com/PigDom"
+        },
+        {
+          "tipo": "telegram",
+          "url": "@DavFru"
         }
       ],
       "roles": [
