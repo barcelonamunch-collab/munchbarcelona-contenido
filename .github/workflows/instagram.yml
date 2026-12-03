@@ -1,0 +1,59 @@
+# Publica en Instagram las publicaciones del mes preparadas en el panel de la web.
+# - Al guardar eventos en el panel (cambia eventos.json) y cada 15 minutos (publicaciones programadas).
+# - Los lunes, renueva las llaves de Instagram para que no caduquen.
+name: Publicar en Instagram
+
+on:
+  push:
+    branches: [main]
+    paths: [eventos.json]
+  schedule:
+    - cron: "*/15 * * * *"
+    - cron: "17 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Nunca dos a la vez: así no se publica nada dos veces
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+jobs:
+  instagram:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Siempre lo último, con lo que ya se haya publicado en otra ejecución
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Renovar llaves
+        if: github.event.schedule == '17 4 * * 1'
+        run: node scripts/publicar-instagram.mjs --renovar
+        env:
+          SECRETOS: ${{ toJSON(secrets) }}
+          GH_TOKEN: ${{ secrets.LLAVE_SECRETOS }}
+
+      - name: Publicar lo pendiente
+        if: github.event.schedule != '17 4 * * 1'
+        run: node scripts/publicar-instagram.mjs
+        env:
+          SECRETOS: ${{ toJSON(secrets) }}
+
+      - name: Guardar el estado para el panel
+        run: |
+          if [ -n "$(git status --porcelain instagram-publicados.json)" ]; then
+            git config user.name "Publicador de Instagram"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add instagram-publicados.json
+            git commit -m "Instagram: estado de las publicaciones"
+            git pull --rebase
+            git push
+          fi
