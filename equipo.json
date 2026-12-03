@@ -33,6 +33,36 @@
       },
       "foto": "imagenes/equipo-alyx.jpeg",
       "enlaces": []
+    },
+    {
+      "id": "persona",
+      "nombre": "Kaa",
+      "descripcion": {
+        "es": "",
+        "ca": ""
+      },
+      "foto": "",
+      "enlaces": []
+    },
+    {
+      "id": "persona-2",
+      "nombre": "Carol",
+      "descripcion": {
+        "es": "",
+        "ca": ""
+      },
+      "foto": "",
+      "enlaces": []
+    },
+    {
+      "id": "persona-3",
+      "nombre": "Dan",
+      "descripcion": {
+        "es": "",
+        "ca": ""
+      },
+      "foto": "",
+      "enlaces": []
     }
   ]
 }
