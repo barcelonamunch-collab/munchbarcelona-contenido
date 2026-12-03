@@ -89,10 +89,10 @@
       "nickname": "",
       "mostrar": "nombre",
       "descripcion": {
-        "es": "",
-        "ca": ""
+        "es": "Switch",
+        "ca": "Switch"
       },
-      "foto": "",
+      "foto": "imagenes/carol-1796326103770.jpg",
       "enlaces": [],
       "roles": [
         "presencial"
@@ -167,11 +167,16 @@
         "es": "Entusiasta de la tecnología, la IA y las practicas BDSM. \nPor ello me encargo de la parte tecnológica del Munch.\nSigo aprendiendo en este mundillo como Dom y simplemente trato de conocer personas con quien compartir intereses.",
         "ca": "Entusiasta de la tecnologia, la IA i les practiques BDSM. \nPer això m'encarrego de la part tecnològica del Munch.\nContinuo aprenent en aquest món com Dom i simplement intento conèixer persones amb qui compartir interessos."
       },
-      "foto": "",
+      "foto": "imagenes/pigdom-1796326137838.jpg",
       "enlaces": [],
       "roles": [
         "it"
-      ]
+      ],
+      "encuadre": {
+        "x": 0,
+        "y": 7,
+        "zoom": 1
+      }
     },
     {
       "id": "persona-8",
