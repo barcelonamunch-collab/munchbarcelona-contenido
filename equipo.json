@@ -38,60 +38,50 @@
         "es": "Munch Escalada",
         "ca": "Munch Escalada"
       }
+    },
+    {
+      "id": "rol",
+      "nombre": {
+        "es": "Coordinación principal",
+        "ca": "Coordinació principal"
+      }
     }
   ],
   "miembros": [
     {
       "id": "conchi",
       "nombre": "Conchi Muñoz",
-      "nickname": "",
-      "mostrar": "nombre",
+      "nickname": "Irimia",
+      "mostrar": "ambos",
       "descripcion": {
         "es": "Sexóloga especializada en BDSM, kink y minorías eróticas. Coordino Munch Barcelona y estoy detrás de gran parte del proyecto. Algunos de mis objetivos son construir y mantener un espacio lo más respetuoso, acogedor y centrado en la comunidad posible.",
         "ca": "Sexòloga especialitzada en BDSM, kink i minories eròtiques. Coordino el Munch Barcelona i soc darrere de bona part del projecte. Alguns dels meus objectius són construir i mantenir un espai tan respectuós, acollidor i centrat en la comunitat com sigui possible."
       },
       "foto": "imagenes/equipo-conchi.jpg",
       "enlaces": [],
-      "roles": []
-    },
-    {
-      "id": "pau",
-      "nombre": "Pau Ignasi",
-      "nickname": "",
-      "mostrar": "nombre",
-      "descripcion": {
-        "es": "Empecé con muchas inquietudes y gracias a la comunidad y las experiencias BDSM he podido crecer y ayudar a más gente como yo, a aprender e integrarse en este mundillo.",
-        "ca": "Vaig començar amb moltes inquietuds i, gràcies a la comunitat i a les experiències BDSM, he pogut créixer i ajudar més gent com jo a aprendre i a integrar-se en aquest món."
-      },
-      "foto": "imagenes/equipo-pau.jpg",
-      "enlaces": [],
-      "roles": []
-    },
-    {
-      "id": "alyx",
-      "nombre": "Alyx",
-      "nickname": "",
-      "mostrar": "nombre",
-      "descripcion": {
-        "es": "Disfruto creando comunidad y acompañando a las personas que se acercan por primera vez al BDSM. Colaboro en la gestión del Munch Barcelona tanto presencialmente como en redes, ayudando a mantener un espacio seguro, respetuoso y acogedor para todas las personas.",
-        "ca": "Gaudeixo creant comunitat i acompanyant les persones que s'acosten per primera vegada al BDSM. Col·laboro en la gestió del Munch Barcelona tant presencialment com a les xarxes, i ajudo a mantenir un espai segur, respectuós i acollidor per a totes les persones."
-      },
-      "foto": "imagenes/equipo-alyx.jpeg",
-      "enlaces": [],
-      "roles": []
+      "roles": [
+        "rol"
+      ]
     },
     {
       "id": "persona",
-      "nombre": "Kaa",
-      "nickname": "",
-      "mostrar": "nombre",
+      "nombre": "",
+      "nickname": "Kaa",
+      "mostrar": "nickname",
       "descripcion": {
         "es": "",
         "ca": ""
       },
       "foto": "",
-      "enlaces": [],
-      "roles": []
+      "enlaces": [
+        {
+          "tipo": "instagram",
+          "url": ""
+        }
+      ],
+      "roles": [
+        "presencial"
+      ]
     },
     {
       "id": "persona-2",
@@ -104,20 +94,129 @@
       },
       "foto": "",
       "enlaces": [],
-      "roles": []
+      "roles": [
+        "presencial"
+      ]
     },
     {
       "id": "persona-3",
-      "nombre": "Dan",
-      "nickname": "",
-      "mostrar": "nombre",
+      "nombre": "",
+      "nickname": "Dan",
+      "mostrar": "nickname",
       "descripcion": {
         "es": "",
         "ca": ""
       },
       "foto": "",
       "enlaces": [],
-      "roles": []
+      "roles": [
+        "presencial"
+      ]
+    },
+    {
+      "id": "persona-4",
+      "nombre": "",
+      "nickname": "Mistyka",
+      "mostrar": "nickname",
+      "descripcion": {
+        "es": "",
+        "ca": ""
+      },
+      "foto": "",
+      "enlaces": [],
+      "roles": [
+        "moderacion"
+      ]
+    },
+    {
+      "id": "persona-5",
+      "nombre": "",
+      "nickname": "Lavi",
+      "mostrar": "nickname",
+      "descripcion": {
+        "es": "",
+        "ca": ""
+      },
+      "foto": "",
+      "enlaces": [],
+      "roles": [
+        "moderacion"
+      ]
+    },
+    {
+      "id": "persona-6",
+      "nombre": "",
+      "nickname": "Azul",
+      "mostrar": "nickname",
+      "descripcion": {
+        "es": "",
+        "ca": ""
+      },
+      "foto": "",
+      "enlaces": [],
+      "roles": [
+        "moderacion"
+      ]
+    },
+    {
+      "id": "persona-7",
+      "nombre": "David",
+      "nickname": "PigDom",
+      "mostrar": "ambos",
+      "descripcion": {
+        "es": "Entusiasta de la tecnología, la IA y las practicas BDSM. \nPor ello me encargo de la parte tecnológica del Munch.\nSigo aprendiendo en este mundillo como Dom y simplemente trato de conocer personas con quien compartir intereses.",
+        "ca": "Entusiasta de la tecnologia, la IA i les practiques BDSM. \nPer això m'encarrego de la part tecnològica del Munch.\nContinuo aprenent en aquest món com Dom i simplement intento conèixer persones amb qui compartir interessos."
+      },
+      "foto": "",
+      "enlaces": [],
+      "roles": [
+        "it"
+      ]
+    },
+    {
+      "id": "persona-8",
+      "nombre": "",
+      "nickname": "Rott",
+      "mostrar": "nickname",
+      "descripcion": {
+        "es": "",
+        "ca": ""
+      },
+      "foto": "",
+      "enlaces": [],
+      "roles": [
+        "munch-jove"
+      ]
+    },
+    {
+      "id": "persona-9",
+      "nombre": "",
+      "nickname": "Supah1",
+      "mostrar": "nickname",
+      "descripcion": {
+        "es": "",
+        "ca": ""
+      },
+      "foto": "",
+      "enlaces": [],
+      "roles": [
+        "munch-jove"
+      ]
+    },
+    {
+      "id": "persona-10",
+      "nombre": "",
+      "nickname": "Mimimimi_",
+      "mostrar": "nickname",
+      "descripcion": {
+        "es": "",
+        "ca": ""
+      },
+      "foto": "",
+      "enlaces": [],
+      "roles": [
+        "munch-escalada"
+      ]
     }
   ]
 }
